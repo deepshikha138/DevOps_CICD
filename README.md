@@ -1,2 +1,1 @@
-demo - simple edit trigger CI/CD
-This is to deploy static website
+demo - simple edit trigger CI/CD to deploy static website
